@@ -1,0 +1,130 @@
+HTML
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<title>Happy Birthday Manyaa 🌸</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;font-family:Georgia,serif;color:#704b5b;background:linear-gradient(135deg,#fff0f5,#fff9f2,#fce4ec);overflow-x:hidden}
+.wrap{max-width:760px;width:92%;margin:auto;padding:30px 0}
+header{text-align:center;padding:35px 10px}
+h1{color:#c65e89;font-size:clamp(38px,8vw,65px);text-shadow:2px 3px 12px #f5c2d5;margin:15px 0}
+h2{color:#bd6688;text-align:center;font-weight:normal}
+.eyebrow{letter-spacing:3px;font:11px Arial;color:#bd8299}
+.sub{font:14px Arial;color:#a77b8c}
+.flowers{font-size:25px;letter-spacing:8px}
+.card{position:relative;background:#ffffffdf;border:2px solid #f7d6e3;border-radius:27px;padding:30px;margin:25px 0;box-shadow:0 12px 35px #d99bb526;overflow:hidden}
+.card:before{content:"✿";position:absolute;top:8px;left:12px;color:#e9a9c0;font-size:25px;opacity:.5}
+.card:after{content:"❀";position:absolute;bottom:8px;right:12px;color:#e9a9c0;font-size:25px;opacity:.5}
+.flower{text-align:center;font-size:38px}
+p{font-size:17px;line-height:1.85}
+.center{text-align:center}
+.highlight{color:#c05d87;font-style:italic}
+.pill{display:inline-block;background:#ffedf3;border:1px solid #f4cbd9;border-radius:30px;padding:10px 15px;margin:5px;font:12px Arial;color:#a95d7d}
+.quote{text-align:center;color:#bd6688;font-size:22px;font-style:italic;line-height:1.6}
+button{display:block;margin:25px auto 10px;border:0;border-radius:30px;padding:15px 25px;color:white;background:linear-gradient(120deg,#e99ab5,#c76e91);font-size:15px;cursor:pointer;box-shadow:0 7px 20px #d88aa755}
+#note{display:none;background:#fff0f5;padding:20px;border-radius:20px;text-align:center;line-height:1.8}
+footer{text-align:center;color:#b58a9b;font:12px Arial;padding:25px}
+.petal{position:fixed;top:-30px;z-index:5;pointer-events:none;animation:fall linear forwards}
+@keyframes fall{to{transform:translate(70px,110vh) rotate(500deg)}}
+.sparkle{position:fixed;z-index:6;pointer-events:none;animation:rise 3s ease-out forwards}
+@keyframes rise{to{transform:translateY(-150px) rotate(180deg);opacity:0}}
+@media(max-width:480px){.card{padding:25px 20px}p{font-size:16px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+<div class="flowers">🌸 ❀ 🌷 ❀ 🌸</div>
+<div class="eyebrow">A LITTLE BIRTHDAY SURPRISE</div>
+<h1>Happy Birthday,<br>Manyaa! 🎀</h1>
+<div class="sub">28 December · Your Special Day ✨</div>
+<div class="flowers">🦋 ♡ 🦋 ♡ 🦋</div>
+</header>
+
+<section class="card">
+<div class="flower">🌷</div>
+<h2>Today Is All About You!</h2>
+<p class="center">Wishing you a day filled with happiness, laughter, beautiful memories and all your favourite things.</p>
+<p class="center">You have a lovely smile, a beautiful personality and a special way of making the people around you feel happy. Never stop being the amazing person you are!</p>
+</section>
+
+<section class="card">
+<div class="flower">🦋</div>
+<h2>A Beautiful Person Inside & Out</h2>
+<p>Your smile can brighten an ordinary day, your kindness makes you special, and your personality is something worth appreciating.</p>
+<p>Always stay confident, keep smiling and never let anyone make you doubt your own worth.</p>
+<p class="center highlight">Keep shining, beautiful soul! 🌸</p>
+</section>
+
+<section class="card">
+<div class="flower">📚</div>
+<h2>To Our Future CA! ✨</h2>
+<p>The journey of becoming a CA isn't easy. It requires patience, dedication, consistency and a lot of hard work. But remember, every successful person once started with a dream and the courage to chase it.</p>
+<p>There might be difficult subjects, long study sessions and challenging exams, but don't let temporary setbacks stop you.</p>
+<p class="center highlight">One day, all your hard work will make you proud. You've got this, Manyaa! 💗</p>
+<div class="center">
+<span class="pill">Dream Big 🌟</span>
+<span class="pill">Stay Strong 💪</span>
+<span class="pill">Keep Learning 📖</span>
+<span class="pill">Future CA 🎓</span>
+</div>
+</section>
+
+<section class="card">
+<div class="flower">🌼</div>
+<h2>A Little Reminder</h2>
+<div class="quote">"Never underestimate how far your dedication and determination can take you."</div>
+<p class="center">Believe in yourself, celebrate your little achievements and enjoy every step of your journey.</p>
+</section>
+
+<section class="card center">
+<div class="flower">🎀</div>
+<h2>One Last Birthday Wish!</h2>
+<p>May this new chapter bring you endless opportunities, peaceful days, genuine friendships, good health and countless reasons to smile.</p>
+<p>May all your dreams find their way to reality. Keep growing, keep glowing and keep being YOU!</p>
+<button onclick="surprise()">Tap For One More Surprise 💌</button>
+<div id="note">🌸 Happy Birthday, Manyaa! 🌸<br><br>May your life always be as beautiful as your dreams. May your efforts bring wonderful results and may happiness follow you wherever you go.<br><br>Have the sweetest birthday! 🦋💗</div>
+</section>
+
+<footer>🌷 A little celebration for a wonderful person 🌷<br>Stay Happy · Stay Blessed · Keep Shining</footer>
+</div>
+
+<script>
+const decorations=['🌸','🌷','✿','❀','🌼','🦋'];
+
+function flowerRain(){
+ for(let i=0;i<22;i++){
+  let p=document.createElement('span');
+  p.className='petal';
+  p.innerText=decorations[Math.floor(Math.random()*decorations.length)];
+  p.style.left=Math.random()*100+'vw';
+  p.style.fontSize=(15+Math.random()*15)+'px';
+  p.style.animationDuration=(7+Math.random()*7)+'s';
+  p.style.animationDelay=Math.random()*5+'s';
+  document.body.appendChild(p);
+  setTimeout(()=>p.remove(),15000);
+ }
+}
+flowerRain();
+
+function surprise(){
+ document.getElementById('note').style.display='block';
+ for(let i=0;i<35;i++){
+  let s=document.createElement('span');
+  s.className='sparkle';
+  s.innerText=['✨','💗','🌸','🎀','🦋'][i%5];
+  s.style.left=Math.random()*100+'vw';
+  s.style.top=(40+Math.random()*55)+'vh';
+  s.style.fontSize=(16+Math.random()*15)+'px';
+  document.body.appendChild(s);
+  setTimeout(()=>s.remove(),3000);
+ }
+}
+</script>
+</body>
+</html>
