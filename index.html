@@ -126,5 +126,36 @@ function surprise(){
  }
 }
 </script>
+
+<style>
+.photo-gallery {
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:14px;
+  margin:20px 0;
+}
+.photo-gallery img {
+  width:100%;
+  height:220px;
+  object-fit:cover;
+  border-radius:16px;
+  box-shadow:0 5px 15px #0002;
+}
+</style>
+
+<section class="card">
+  <h2 class="center">Our Beautiful Memories ❤️</h2>
+  <div class="photo-gallery">
+    <img src="photo1.jpg" alt="Memory 1">
+    <img src="photo2.jpg" alt="Memory 2">
+    <img src="photo3.jpg" alt="Memory 3">
+    <img src="photo4.jpg" alt="Memory 4">
+    <img src="photo5.jpg" alt="Memory 5">
+    <img src="photo6.jpg" alt="Memory 6">
+    <img src="photo7.jpg" alt="Memory 7">
+    <img src="photo8.jpg" alt="Memory 8">
+  </div>
+</section>
+
 </body>
 </html>
